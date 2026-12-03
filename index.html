@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Belfast Flatpack Services provides reliable flatpack furniture assembly across Belfast and surrounding areas of Northern Ireland. Call for a quote.">
+  <meta name="theme-color" content="#12243a">
+  <title>Belfast Flatpack Services | Furniture Assembly in Belfast</title>
+  <style>
+    :root{--navy:#12243a;--blue:#245b82;--gold:#e9ad45;--ink:#1c2936;--muted:#647487;--paper:#f5f7fa;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.6;background:var(--white)}
+    a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .top{background:var(--navy);color:#dce7f1;font-size:.9rem;padding:9px 0}
+    .top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #e8edf2}
+    nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:850;letter-spacing:-.03em;color:var(--navy);line-height:1.1}
+    .mark{width:43px;height:43px;border-radius:12px;background:var(--gold);display:grid;place-items:center;color:var(--navy);font-size:1.35rem}
+    .brand small{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:750;margin-top:4px}
+    .navlinks{display:flex;align-items:center;gap:24px}.navlinks a{text-decoration:none;font-size:.94rem;font-weight:650}
+    .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--gold);color:var(--navy);font-weight:850;padding:13px 19px;border-radius:9px;box-shadow:0 5px 15px #12243a1c}
+    .btn.dark{background:var(--navy);color:#fff}.btn.outline{background:transparent;border:1px solid #ffffff80;color:#fff;box-shadow:none}
+    .hero{background:linear-gradient(115deg,#102239 0%,#1e496b 100%);color:#fff;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:470px;height:470px;border:1px solid #ffffff20;border-radius:50%;right:-120px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center;padding:82px 0 88px;position:relative;z-index:1}
+    .eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;font-weight:850;color:var(--gold)}
+    h1{font-size:clamp(2.5rem,5vw,4.6rem);line-height:1.04;letter-spacing:-.055em;margin:15px 0 20px;max-width:720px}
+    .hero p{font-size:1.13rem;color:#dbe6ef;max-width:600px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-card{background:#fff;color:var(--ink);padding:27px;border-radius:18px;box-shadow:0 25px 60px #07152555;max-width:370px;justify-self:end;width:100%}
+    .tool-icon{width:58px;height:58px;background:#fff3d9;border-radius:15px;display:grid;place-items:center;font-size:1.8rem}
+    .hero-card h2{font-size:1.4rem;margin:18px 0 8px;color:var(--navy)}
+    .hero-card p{font-size:.98rem;color:var(--muted);margin:0}
+    .trust{background:#f2f5f8;padding:18px 0}
+    .trustrow{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#33475b;font-weight:750;font-size:.92rem}
+    .trustrow span:before{content:"✓";color:#18734d;font-weight:900;margin-right:9px}
+    section{padding:76px 0}.section-head{max-width:650px;margin-bottom:34px}
+    .kicker{color:var(--blue);font-size:.78rem;font-weight:850;letter-spacing:.15em;text-transform:uppercase}
+    h2{color:var(--navy);font-size:clamp(1.9rem,3vw,2.8rem);line-height:1.13;letter-spacing:-.04em;margin:10px 0 13px}
+    .section-head p{color:var(--muted);margin:0;font-size:1.05rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{border:1px solid #e4eaf0;border-radius:15px;padding:25px;background:#fff}
+    .card .ico{font-size:1.65rem}.card h3{color:var(--navy);margin:13px 0 7px;font-size:1.15rem}.card p{color:var(--muted);margin:0;font-size:.96rem}
+    .about{background:var(--paper)}
+    .aboutgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+    .feature-panel{background:var(--navy);color:#fff;border-radius:18px;padding:32px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between}
+    .feature-panel .big{font-size:3.1rem}.feature-panel p{color:#d9e4ed;margin:8px 0 0}
+    .aboutcopy p{color:var(--muted)}
+    .area{background:#fff}
+    .area-box{background:#f3f6f9;border-radius:17px;padding:30px;display:flex;justify-content:space-between;gap:30px;align-items:center}
+    .area-box p{margin:0;color:var(--muted);max-width:680px}
+    .contact{background:var(--navy);color:#fff}
+    .contact h2{color:#fff}.contact .section-head p{color:#d4e0ea}
+    .contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .contactitem{background:#ffffff12;border:1px solid #ffffff20;padding:24px;border-radius:13px}
+    .contactitem small{display:block;color:#b9cbd9;text-transform:uppercase;letter-spacing:.12em;font-weight:800;margin-bottom:7px}
+    .contactitem a{font-size:1.08rem;font-weight:750;text-decoration:none;overflow-wrap:anywhere}
+    .contactitem a:hover{text-decoration:underline}
+    .contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    footer{background:#0b1929;color:#b9c7d4;padding:24px 0;font-size:.88rem}
+    footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid,.aboutgrid{grid-template-columns:1fr}.hero-grid{padding:62px 0}.hero-card{justify-self:start}.cards{grid-template-columns:1fr 1fr}.navlinks{display:none}.area-box{display:block}.area-box .btn{margin-top:18px}}
+    @media(max-width:540px){.cards,.contactgrid{grid-template-columns:1fr}section{padding:58px 0}.wrap{width:min(100% - 30px,1120px)}.top .wrap{font-size:.8rem}.hero-grid{gap:32px}}
+  </style>
+</head>
+<body>
+  <div class="top"><div class="wrap"><span>Flatpack furniture assembly</span><span>Belfast &amp; surrounding areas of Northern Ireland</span></div></div>
+  <header><nav class="wrap">
+    <a class="brand" href="#home"><span class="mark">⌁</span><span>BELFAST FLATPACK<small>SERVICES</small></span></a>
+    <div class="navlinks"><a href="#services">Services</a><a href="#about">Why choose us</a><a href="#areas">Areas covered</a><a href="#contact">Contact</a></div>
+    <a class="btn" href="tel:07542656685">Call for a quote</a>
+  </nav></header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Belfast &amp; surrounding areas</div>
+        <h1>Flatpack furniture, assembled with care.</h1>
+        <p>Need a hand putting your new furniture together? Belfast Flatpack Services can help take the stress out of flatpack assembly, so you can enjoy your space sooner.</p>
+        <div class="actions"><a class="btn" href="tel:07542656685">Call 07542 656685</a><a class="btn outline" href="mailto:belfastflatpackservice@gmail.com?subject=Flatpack%20assembly%20quote">Request a quote by email</a></div>
+      </div>
+      <div class="hero-card"><div class="tool-icon">🛠️</div><h2>A straightforward service, from start to finish.</h2><p>Tell us what needs assembling and where you are. Get in touch to discuss your job and arrange a quote.</p></div>
+    </div></section>
+
+    <div class="trust"><div class="wrap trustrow"><span>Friendly, professional service</span><span>Careful furniture assembly</span><span>Local area coverage</span></div></div>
+
+    <section id="services"><div class="wrap">
+      <div class="section-head"><div class="kicker">What we can help with</div><h2>Get your furniture built and ready to use.</h2><p>From everyday essentials to bigger furniture projects, get in touch to discuss what you need assembled.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">🛏️</div><h3>Beds &amp; bedroom furniture</h3><p>Beds, wardrobes, bedside tables, chests of drawers and more.</p></article>
+        <article class="card"><div class="ico">🛋️</div><h3>Living room furniture</h3><p>TV units, shelving, bookcases, sideboards and storage units.</p></article>
+        <article class="card"><div class="ico">🪑</div><h3>Desks &amp; office furniture</h3><p>Desks, office chairs, cabinets and home-office storage.</p></article>
+        <article class="card"><div class="ico">🧸</div><h3>Children's furniture</h3><p>Suitable flatpack furniture for bedrooms, playrooms and storage.</p></article>
+        <article class="card"><div class="ico">📦</div><h3>Storage &amp; shelving</h3><p>Bookcases, shelving systems, cupboards and practical storage.</p></article>
+        <article class="card"><div class="ico">🔧</div><h3>Dismantling &amp; reassembly</h3><p>Ask about taking furniture apart and putting it back together.</p></article>
+      </div>
+    </div></section>
+
+    <section class="about" id="about"><div class="wrap aboutgrid">
+      <div class="feature-panel"><div class="big">✓</div><div><div class="eyebrow">Belfast Flatpack Services</div><h2 style="color:#fff;margin-bottom:8px">A little help makes a big difference.</h2><p>Clear communication, careful work and a tidy finish matter.</p></div></div>
+      <div class="aboutcopy"><div class="kicker">Why get in touch?</div><h2>Make furniture assembly one less thing to worry about.</h2><p>Flatpack instructions and piles of parts can turn a new purchase into a long afternoon. Get in touch with Belfast Flatpack Services to talk through your furniture, your location and what you'd like done.</p><p>For a quicker quote, include the furniture type or product link, how many items need assembled, and your area.</p><a class="btn dark" href="mailto:belfastflatpackservice@gmail.com?subject=Flatpack%20assembly%20enquiry">Tell us about your job</a></div>
+    </div></section>
+
+    <section class="area" id="areas"><div class="wrap">
+      <div class="section-head"><div class="kicker">Where we work</div><h2>Belfast and surrounding areas.</h2><p>Based around Belfast Flatpack Services covers Belfast and surrounding areas of Northern Ireland. Contact us with your postcode to check availability for your location.</p></div>
+      <div class="area-box"><p><strong>Not sure if we cover your area?</strong><br>Send your town or postcode and the details of your job. We'll be happy to discuss it with you.</p><a class="btn dark" href="mailto:belfastflatpackservice@gmail.com?subject=Area%20coverage%20enquiry">Check your area</a></div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Let's get it sorted</div><h2>Need a quote?</h2><p>Call or email with a few details about your furniture and where you're based.</p></div>
+      <div class="contactgrid">
+        <div class="contactitem"><small>Call us</small><a href="tel:07542656685">07542 656685</a></div>
+        <div class="contactitem"><small>Email us</small><a href="mailto:belfastflatpackservice@gmail.com">belfastflatpackservice@gmail.com</a></div>
+      </div>
+      <div class="contact-actions"><a class="btn" href="tel:07542656685">Call now</a><a class="btn outline" href="mailto:belfastflatpackservice@gmail.com?subject=Quote%20request%20-%20Belfast%20Flatpack%20Services">Email for a quote</a></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><span>© <span id="year">2026</span> Belfast Flatpack Services</span><span>Serving Belfast &amp; surrounding areas of Northern Ireland</span></div></footer>
+</body>
+</html>
